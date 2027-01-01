@@ -1,0 +1,6 @@
+### Type of ledger entry (income or expense).
+enum: TransactionType
+serialized: byName
+values:
+  - income
+  - expense

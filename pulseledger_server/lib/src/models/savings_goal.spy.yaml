@@ -1,0 +1,15 @@
+### Personal savings target with progress tracking.
+class: SavingsGoal
+table: savings_goal
+fields:
+  ownerId: UuidValue
+  name: String
+  targetCents: int
+  savedCents: int
+  deadline: DateTime?
+  colorHex: String
+  iconKey: String
+  createdAt: DateTime
+indexes:
+  savings_goal_owner_idx:
+    fields: ownerId

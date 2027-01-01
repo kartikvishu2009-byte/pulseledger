@@ -1,0 +1,21 @@
+### Computed monthly financial overview cached in Redis / Serverpod cache.
+class: DashboardSummary
+fields:
+  monthKey: String
+  totalBalanceCents: int
+  monthlyIncomeCents: int
+  monthlyExpenseCents: int
+  netCashflowCents: int
+  savingsRatePercent: double
+  monthlySubscriptionBurnCents: int
+  annualSubscriptionBurnCents: int
+  upcomingRenewalsCount: int
+  upcomingRenewals: List<Subscription>
+  budgetAlerts: List<BudgetStatus>
+  categoryBreakdown: List<CategoryBreakdown>
+  sixMonthTrend: List<MonthlyCashflowPoint>
+  totalGoalSavedCents: int
+  totalGoalTargetCents: int
+  cacheHit: bool
+  cacheSource: String
+  generatedAt: DateTime

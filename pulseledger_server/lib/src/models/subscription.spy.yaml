@@ -1,0 +1,16 @@
+### Recurring bill or digital subscription tracked by a user.
+class: Subscription
+table: subscription
+fields:
+  ownerId: UuidValue
+  name: String
+  amountCents: int
+  billingCycle: BillingCycle
+  category: TransactionCategory
+  nextRenewalDate: DateTime
+  isActive: bool
+  notes: String?
+  createdAt: DateTime
+indexes:
+  subscription_owner_renewal_idx:
+    fields: ownerId, nextRenewalDate

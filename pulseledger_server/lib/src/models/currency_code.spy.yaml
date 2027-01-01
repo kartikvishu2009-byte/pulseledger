@@ -1,0 +1,8 @@
+### Supported display currencies.
+enum: CurrencyCode
+serialized: byName
+values:
+  - usd
+  - inr
+  - eur
+  - gbp

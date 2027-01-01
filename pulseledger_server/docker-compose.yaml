@@ -1,0 +1,44 @@
+services:
+  # Development services
+  postgres:
+    image: ghcr.io/serverpod/postgres:16
+    ports:
+      - "8090:5432"
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_DB: pulseledger
+      POSTGRES_PASSWORD: "${POSTGRES_PASSWORD:-local_dev_password_change_me}"
+    volumes:
+      - pulseledger_data:/var/lib/postgresql/data
+
+  redis:
+    image: redis:6.2.6
+    ports:
+      - "8091:6379"
+    command: redis-server --requirepass "${REDIS_PASSWORD:-local_redis_password_change_me}"
+    environment:
+      - REDIS_REPLICATION_MODE=master
+
+  # Test services
+  postgres_test:
+    image: ghcr.io/serverpod/postgres:16
+    ports:
+      - "9090:5432"
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_DB: pulseledger_test
+      POSTGRES_PASSWORD: "${POSTGRES_TEST_PASSWORD:-local_test_password_change_me}"
+    volumes:
+      - pulseledger_test_data:/var/lib/postgresql/data
+
+  redis_test:
+    image: redis:6.2.6
+    ports:
+      - "9091:6379"
+    command: redis-server --requirepass "${REDIS_TEST_PASSWORD:-local_test_redis_change_me}"
+    environment:
+      - REDIS_REPLICATION_MODE=master
+
+volumes:
+  pulseledger_data:
+  pulseledger_test_data:

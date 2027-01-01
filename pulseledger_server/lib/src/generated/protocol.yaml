@@ -1,0 +1,45 @@
+emailIdp:
+  - startOtpLogin:
+  - verifyOtpLoginCode:
+  - finishOtpLogin:
+  - finishOtpRegistration:
+  - login:
+  - startRegistration:
+  - verifyRegistrationCode:
+  - finishRegistration:
+  - startPasswordReset:
+  - verifyPasswordResetCode:
+  - finishPasswordReset:
+  - hasAccount:
+jwtRefresh:
+  - refreshAccessToken:
+greeting:
+  - hello:
+budget:
+  - listBudgetStatuses:
+  - upsertBudget:
+  - deleteBudget:
+dashboard:
+  - getSummary:
+  - getPreferences:
+  - updatePreferences:
+  - seedSampleData:
+  - clearAllUserData:
+  - watchUpdates:
+goal:
+  - listGoals:
+  - createGoal:
+  - contributeToGoal:
+  - deleteGoal:
+subscription:
+  - listSubscriptions:
+  - createSubscription:
+  - toggleSubscription:
+  - paySubscriptionRenewal:
+  - deleteSubscription:
+transaction:
+  - listTransactions:
+  - createTransaction:
+  - updateTransaction:
+  - deleteTransaction:
+  - exportCsv:

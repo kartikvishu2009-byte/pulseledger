@@ -1,0 +1,17 @@
+### Categories for transactions, budgets, and subscriptions.
+enum: TransactionCategory
+serialized: byName
+values:
+  - salary
+  - freelance
+  - investments
+  - housing
+  - food
+  - transport
+  - utilities
+  - entertainment
+  - health
+  - shopping
+  - subscriptions
+  - savings
+  - other

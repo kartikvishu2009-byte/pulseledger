@@ -1,0 +1,14 @@
+### Monthly spending limit per category for an authenticated user.
+class: CategoryBudget
+table: category_budget
+fields:
+  ownerId: UuidValue
+  category: TransactionCategory
+  monthKey: String
+  limitCents: int
+  alertThresholdPercent: int
+  updatedAt: DateTime
+indexes:
+  budget_owner_cat_month_idx:
+    fields: ownerId, category, monthKey
+    unique: true

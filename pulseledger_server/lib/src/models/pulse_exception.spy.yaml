@@ -1,0 +1,5 @@
+### Structured API error returned on validation or authorization failures.
+exception: PulseException
+fields:
+  message: String
+  code: String

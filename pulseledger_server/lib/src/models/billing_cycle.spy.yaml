@@ -1,0 +1,7 @@
+### Recurrence cadence for a subscription or recurring bill.
+enum: BillingCycle
+serialized: byName
+values:
+  - weekly
+  - monthly
+  - yearly

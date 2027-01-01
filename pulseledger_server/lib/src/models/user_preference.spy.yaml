@@ -1,0 +1,14 @@
+### Per-user preferences for display currency, profile name, and targets.
+class: UserPreference
+table: user_preference
+fields:
+  ownerId: UuidValue
+  displayName: String
+  currency: CurrencyCode
+  monthlyIncomeTargetCents: int
+  darkModeEnabled: bool
+  updatedAt: DateTime
+indexes:
+  user_pref_owner_idx:
+    fields: ownerId
+    unique: true

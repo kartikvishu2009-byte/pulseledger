@@ -1,0 +1,6 @@
+### Spending share for a single category.
+class: CategoryBreakdown
+fields:
+  category: TransactionCategory
+  spentCents: int
+  sharePercent: double

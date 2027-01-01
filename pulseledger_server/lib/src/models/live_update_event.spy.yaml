@@ -1,0 +1,7 @@
+### Real-time change event broadcast over Serverpod messages / Redis pub-sub.
+class: LiveUpdateEvent
+fields:
+  eventType: String
+  entityId: int?
+  message: String
+  timestamp: DateTime

@@ -1,0 +1,7 @@
+### Aggregated cashflow totals for a single calendar month (YYYY-MM).
+class: MonthlyCashflowPoint
+fields:
+  monthKey: String
+  incomeCents: int
+  expenseCents: int
+  netCents: int

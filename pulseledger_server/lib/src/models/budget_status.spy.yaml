@@ -1,0 +1,8 @@
+### Computed budget utilization status for a category and month.
+class: BudgetStatus
+fields:
+  budget: CategoryBudget
+  spentCents: int
+  remainingCents: int
+  utilizationPercent: double
+  status: String

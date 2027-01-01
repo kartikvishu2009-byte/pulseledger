@@ -1,0 +1,21 @@
+### A user-scoped income or expense transaction stored in PostgreSQL.
+class: LedgerTransaction
+table: ledger_transaction
+fields:
+  ownerId: UuidValue
+  title: String
+  amountCents: int
+  type: TransactionType
+  category: TransactionCategory
+  note: String?
+  accountName: String
+  occurredAt: DateTime
+  isRecurring: bool
+  linkedGoalId: int?
+  linkedSubscriptionId: int?
+  createdAt: DateTime
+indexes:
+  ledger_tx_owner_date_idx:
+    fields: ownerId, occurredAt
+  ledger_tx_owner_category_idx:
+    fields: ownerId, category
